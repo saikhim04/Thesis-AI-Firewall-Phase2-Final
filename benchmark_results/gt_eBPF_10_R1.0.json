@@ -1,0 +1,8006 @@
+{
+  "rule_file": "firewall_rules10_final.txt",
+  "total_packets": 1000,
+  "packets": [
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 53284,
+      "dst_port": 39547,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "58.129.82.23",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 18775,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 57007,
+      "dst_port": 771,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "253.151.14.77",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 62713,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 41990,
+      "dst_port": 31813,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "136.129.151.135",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 57385,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "133.138.202.113",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54338,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.135.189",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 32618,
+      "dst_port": 25986,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 33442,
+      "dst_port": 53120,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 54190,
+      "dst_port": 3033,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "122.220.12.75",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24761,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 37491,
+      "dst_port": 29778,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50300,
+      "dst_port": 8289,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "230.13.231.3",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 50990,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.219.202",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 25045,
+      "dst_port": 49157,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.31.23",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 58337,
+      "dst_port": 47191,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 51723,
+      "dst_port": 53272,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.171",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 21577,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "43.229.197.179",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 60014,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 26795,
+      "dst_port": 27670,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "40.209.140.132",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 12685,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 30093,
+      "dst_port": 16123,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.89.151",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 12432,
+      "dst_port": 28358,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 55077,
+      "dst_port": 37260,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43512,
+      "dst_port": 23970,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "62.15.20.71",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27754,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.122.183",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 24899,
+      "dst_port": 3671,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50829,
+      "dst_port": 3457,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43243,
+      "dst_port": 1697,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 25748,
+      "dst_port": 33409,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.249",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 48186,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "79.111.36.56",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 58212,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 17173,
+      "dst_port": 8037,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 26930,
+      "dst_port": 54645,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 46759,
+      "dst_port": 64376,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.63",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 18707,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.55",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 61536,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "154.230.133.80",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 41169,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "14.202.25.97",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 47129,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "93.162.18.88",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 57183,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.41.195",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 20922,
+      "dst_port": 38504,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.229",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 40930,
+      "dst_port": 993,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 10052,
+      "dst_port": 26697,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "122.184.48.246",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 52643,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "230.36.151.118",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 36672,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "103.250.160.237",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 30045,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.150",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 21243,
+      "dst_port": 59026,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "114.7.118.44",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35295,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "44.238.205.53",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 57978,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.229.67",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 38078,
+      "dst_port": 16907,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "227.127.135.87",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 14540,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "246.226.236.169",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 22261,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "35.63.91.196",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 35691,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.75",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 62167,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 59387,
+      "dst_port": 25100,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "123.177.239.192",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 58811,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 39663,
+      "dst_port": 52151,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "108.41.81.87",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38079,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.97.254",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 45586,
+      "dst_port": 46495,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.231.15.83",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 47909,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 36239,
+      "dst_port": 2628,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "118.153.128.157",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 37252,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 36156,
+      "dst_port": 46947,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.37",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 61968,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 19434,
+      "dst_port": 4210,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 37886,
+      "dst_port": 45057,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "233.247.113.61",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35374,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "144.9.82.32",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24043,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 30915,
+      "dst_port": 15715,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "244.221.139.114",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43733,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58338,
+      "dst_port": 14933,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "67.81.237.122",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35019,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 37878,
+      "dst_port": 10928,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "56.248.244.247",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 60587,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.32",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 44833,
+      "dst_port": 23114,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24047,
+      "dst_port": 30556,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "200.153.32.182",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 57671,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 40311,
+      "dst_port": 10867,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.174",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 21033,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "14.23.3.60",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 18668,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.243",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 20715,
+      "dst_port": 36573,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "196.111.30.207",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 47771,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "230.18.119.197",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 47778,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.184",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 29758,
+      "dst_port": 24556,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "128.168.167.203",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 51977,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "2.11.171.146",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 40454,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28751,
+      "dst_port": 51396,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 47505,
+      "dst_port": 6968,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42087,
+      "dst_port": 15589,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "205.18.95.170",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 43210,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 12754,
+      "dst_port": 61549,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 31677,
+      "dst_port": 6566,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.205",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 10153,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 51152,
+      "dst_port": 53544,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.68",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 46252,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 36876,
+      "dst_port": 7977,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.239",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 13635,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11937,
+      "dst_port": 14804,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28205,
+      "dst_port": 13461,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 37870,
+      "dst_port": 2558,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.70.162",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 24854,
+      "dst_port": 44024,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.54",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 55099,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 37295,
+      "dst_port": 47682,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.56",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 24205,
+      "dst_port": 59095,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 60679,
+      "dst_port": 14380,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 21059,
+      "dst_port": 6720,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "22.230.211.82",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 14079,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.218",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 47123,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "183.153.34.122",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 55464,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45531,
+      "dst_port": 46718,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21226,
+      "dst_port": 23318,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.231.227",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 64380,
+      "dst_port": 16735,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "178.244.121.49",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 20835,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "244.253.15.160",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 54683,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "244.101.198.160",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50820,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 36954,
+      "dst_port": 1153,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11026,
+      "dst_port": 15379,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.147",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 54226,
+      "dst_port": 116,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.13",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 31537,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "239.99.202.186",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 54615,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.100",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 28161,
+      "dst_port": 35781,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21795,
+      "dst_port": 83,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42727,
+      "dst_port": 32852,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.67.67",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 62915,
+      "dst_port": 43441,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.89.212",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 12952,
+      "dst_port": 33743,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 44749,
+      "dst_port": 47627,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "58.149.187.218",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 63491,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.217",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 31191,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.102.134.171",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 39106,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "101.156.73.48",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 26787,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.134",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 10706,
+      "dst_port": 13089,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "156.199.120.253",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 57066,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "72.213.161.173",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 59082,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27765,
+      "dst_port": 61182,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 11244,
+      "dst_port": 18252,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 41667,
+      "dst_port": 43804,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42332,
+      "dst_port": 11706,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "31.189.164.61",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 59570,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33604,
+      "dst_port": 45003,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 18869,
+      "dst_port": 10430,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 55735,
+      "dst_port": 30735,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "30.54.45.87",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24551,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.7.197",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 36276,
+      "dst_port": 15267,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 53980,
+      "dst_port": 59761,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 29067,
+      "dst_port": 16661,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.95",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 10321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 56281,
+      "dst_port": 24138,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 40216,
+      "dst_port": 10453,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.171.12",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 60260,
+      "dst_port": 1793,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "99.232.72.188",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58592,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.117",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 62415,
+      "dst_port": 21746,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "100.116.199.67",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 30723,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "245.235.116.9",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 40746,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 22319,
+      "dst_port": 51132,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "221.163.126.204",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 64359,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "72.73.144.70",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45430,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.251",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 45521,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.182",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 17344,
+      "dst_port": 11678,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 64631,
+      "dst_port": 21267,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 53007,
+      "dst_port": 7348,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.212",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 33099,
+      "dst_port": 31553,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "117.28.123.70",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 22859,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.163.112",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 57108,
+      "dst_port": 19322,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35740,
+      "dst_port": 20400,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.110.45",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 45735,
+      "dst_port": 61205,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35160,
+      "dst_port": 19576,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 34682,
+      "dst_port": 21420,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 26208,
+      "dst_port": 12180,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 18730,
+      "dst_port": 29787,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 48111,
+      "dst_port": 31554,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "166.48.97.26",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 11589,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 42471,
+      "dst_port": 47650,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50606,
+      "dst_port": 17225,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "111.148.40.69",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 39014,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 58755,
+      "dst_port": 23391,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19198,
+      "dst_port": 17123,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.193",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 50133,
+      "dst_port": 7872,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.91",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 55026,
+      "dst_port": 26839,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.43.179",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 61548,
+      "dst_port": 15262,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "140.243.38.31",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 16674,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.76",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 34326,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.15",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 25867,
+      "dst_port": 63256,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 15272,
+      "dst_port": 55783,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32904,
+      "dst_port": 22859,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.132",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 21663,
+      "dst_port": 4156,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "219.210.155.117",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28294,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 16243,
+      "dst_port": 37489,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 59000,
+      "dst_port": 58213,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 20814,
+      "dst_port": 53140,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 39316,
+      "dst_port": 35448,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 11698,
+      "dst_port": 39213,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "215.53.195.228",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 27298,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "33.87.177.222",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 63692,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "138.118.211.68",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45065,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 63102,
+      "dst_port": 51396,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "184.179.161.33",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 59818,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 60541,
+      "dst_port": 60210,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.240.25",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 43221,
+      "dst_port": 61491,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 53477,
+      "dst_port": 20610,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 48333,
+      "dst_port": 28373,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 16840,
+      "dst_port": 20499,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.185.227.114",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 36138,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "92.207.142.58",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 42111,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42715,
+      "dst_port": 17056,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19512,
+      "dst_port": 21543,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 57563,
+      "dst_port": 20996,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.180",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 16053,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "250.248.77.10",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 17849,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "42.113.2.240",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35134,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "36.19.179.119",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27088,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "117.91.154.79",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21556,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "221.41.165.162",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 55164,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11591,
+      "dst_port": 20189,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45303,
+      "dst_port": 56580,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 55895,
+      "dst_port": 60322,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "81.14.64.5",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 23051,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 36877,
+      "dst_port": 61771,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 54551,
+      "dst_port": 45158,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 41325,
+      "dst_port": 26886,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 63081,
+      "dst_port": 49101,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "145.106.42.92",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 59551,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "14.181.139.133",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19869,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.188",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 63631,
+      "dst_port": 3332,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "41.87.2.65",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58507,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "228.106.35.75",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11988,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 64225,
+      "dst_port": 32630,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 31694,
+      "dst_port": 21069,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45957,
+      "dst_port": 57452,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "50.155.198.225",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 21768,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 54719,
+      "dst_port": 49851,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.26",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 51822,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 40135,
+      "dst_port": 57331,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.52.89",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 17629,
+      "dst_port": 33098,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 35255,
+      "dst_port": 475,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.90",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 53220,
+      "dst_port": 30901,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 13519,
+      "dst_port": 38486,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 56868,
+      "dst_port": 5585,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50455,
+      "dst_port": 6348,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 28635,
+      "dst_port": 8710,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "16.27.73.4",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 43136,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32793,
+      "dst_port": 29183,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "80.103.140.237",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 57521,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 15353,
+      "dst_port": 45495,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 13404,
+      "dst_port": 62049,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "56.111.95.172",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 22589,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 56561,
+      "dst_port": 31663,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 14820,
+      "dst_port": 58748,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 22174,
+      "dst_port": 37565,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "206.246.215.32",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 15384,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 56892,
+      "dst_port": 24153,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "64.175.216.208",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 30686,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "197.181.79.185",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 26828,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "16.54.15.178",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 57384,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 12179,
+      "dst_port": 27477,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 41925,
+      "dst_port": 62176,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27177,
+      "dst_port": 39287,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "61.46.80.106",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 24131,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "243.88.113.190",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27926,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 38195,
+      "dst_port": 29951,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "175.52.31.0",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 47297,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 60590,
+      "dst_port": 42247,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 59826,
+      "dst_port": 9239,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 55840,
+      "dst_port": 52787,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.148",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 30582,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 36149,
+      "dst_port": 48344,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "21.240.38.82",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 34611,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.98",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 31171,
+      "dst_port": 3105,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.96.48",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 19778,
+      "dst_port": 63301,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.17",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 64387,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.13",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 47854,
+      "dst_port": 60420,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "3.193.220.90",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 62219,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32079,
+      "dst_port": 45917,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 53641,
+      "dst_port": 37249,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "247.229.88.27",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 40974,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 47711,
+      "dst_port": 10543,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "37.9.36.212",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32133,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 55524,
+      "dst_port": 61142,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.122.123",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 26237,
+      "dst_port": 37022,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 17428,
+      "dst_port": 41886,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 45431,
+      "dst_port": 49732,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.25",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 22206,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38981,
+      "dst_port": 43651,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 16331,
+      "dst_port": 34818,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 16264,
+      "dst_port": 51620,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "164.8.208.240",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35338,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "18.176.149.43",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58997,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "169.37.16.165",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 46376,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 59209,
+      "dst_port": 31824,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.242.162",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 43018,
+      "dst_port": 60583,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 42275,
+      "dst_port": 51172,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 36347,
+      "dst_port": 45966,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 61660,
+      "dst_port": 58142,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 62239,
+      "dst_port": 31976,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21579,
+      "dst_port": 50310,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 24112,
+      "dst_port": 64011,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.100",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 41145,
+      "dst_port": 51011,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.185.97",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 31643,
+      "dst_port": 51523,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24405,
+      "dst_port": 29649,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 32888,
+      "dst_port": 58270,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "112.193.2.198",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38483,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "209.109.17.32",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 37958,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "61.0.108.39",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 52361,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "59.95.23.139",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 64072,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "125.190.57.192",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 31380,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 34230,
+      "dst_port": 40031,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "254.172.63.60",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 64543,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19796,
+      "dst_port": 27861,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19217,
+      "dst_port": 20649,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.58.214",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 35521,
+      "dst_port": 4706,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58382,
+      "dst_port": 33044,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 64876,
+      "dst_port": 54840,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 39766,
+      "dst_port": 29765,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50893,
+      "dst_port": 60757,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "184.112.24.1",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 37382,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45632,
+      "dst_port": 55186,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "44.98.15.150",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 62228,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "14.230.204.219",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 63301,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.136",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 26692,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "163.86.65.137",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 22788,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "149.22.225.81",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 31512,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 45518,
+      "dst_port": 26316,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 15694,
+      "dst_port": 8773,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 44258,
+      "dst_port": 18244,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 31522,
+      "dst_port": 37931,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 40090,
+      "dst_port": 20451,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 49082,
+      "dst_port": 7139,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 53795,
+      "dst_port": 49819,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 47092,
+      "dst_port": 47235,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28149,
+      "dst_port": 59585,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32607,
+      "dst_port": 65349,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "219.0.16.80",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 18518,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.53",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 25178,
+      "dst_port": 60955,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.164",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 25237,
+      "dst_port": 32558,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 49855,
+      "dst_port": 46667,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "104.157.191.110",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 61899,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33968,
+      "dst_port": 29937,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.168.130",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 58554,
+      "dst_port": 28586,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 16440,
+      "dst_port": 28742,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.50",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 53533,
+      "dst_port": 38506,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 18590,
+      "dst_port": 19530,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.204.124",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 19855,
+      "dst_port": 25007,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.170",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 17884,
+      "dst_port": 25543,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 59140,
+      "dst_port": 37054,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.12",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 40324,
+      "dst_port": 21424,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.223",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 64401,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 22718,
+      "dst_port": 22388,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "221.183.39.27",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 27947,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.229",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 39319,
+      "dst_port": 40919,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 31045,
+      "dst_port": 29147,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21224,
+      "dst_port": 62490,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "117.78.90.193",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 34984,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.217",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 36246,
+      "dst_port": 16915,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45290,
+      "dst_port": 40763,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "154.75.58.209",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 39868,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42078,
+      "dst_port": 41387,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.121.191",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 57540,
+      "dst_port": 60670,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 50532,
+      "dst_port": 56968,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "109.68.186.92",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 19144,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "46.183.93.211",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 63446,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "21.94.174.149",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 31423,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "11.168.69.159",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50777,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 20782,
+      "dst_port": 24485,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.234",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 22367,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 10274,
+      "dst_port": 53201,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "185.241.197.15",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 53394,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33733,
+      "dst_port": 51050,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 12269,
+      "dst_port": 64841,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50498,
+      "dst_port": 26485,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "236.16.73.220",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 24724,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "37.203.234.106",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 34557,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.182.216",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 27835,
+      "dst_port": 21947,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 42499,
+      "dst_port": 13235,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "120.217.208.143",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 10426,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 31271,
+      "dst_port": 10750,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "6.188.183.55",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 24800,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.49.29",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 31630,
+      "dst_port": 56869,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "213.27.100.196",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 36441,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "96.187.168.98",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 51432,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 60250,
+      "dst_port": 55055,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 47390,
+      "dst_port": 47963,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 29369,
+      "dst_port": 41666,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "118.143.56.35",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 49681,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.36.27",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 10941,
+      "dst_port": 26057,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 24087,
+      "dst_port": 18425,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 51888,
+      "dst_port": 53499,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.19",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 62287,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.13",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 25493,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "106.76.186.175",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21211,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.197",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 46332,
+      "dst_port": 2675,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "185.158.205.32",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 27235,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "154.99.152.19",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 10783,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "21.57.157.83",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 11048,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "72.120.20.105",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27527,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 27400,
+      "dst_port": 52292,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "90.67.196.131",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 39770,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.40",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 55972,
+      "dst_port": 17832,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 12155,
+      "dst_port": 34394,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 10433,
+      "dst_port": 42161,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "9.7.71.76",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 38294,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.59",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 52938,
+      "dst_port": 25289,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "170.92.4.224",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 35388,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.160",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 60645,
+      "dst_port": 59357,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 16701,
+      "dst_port": 23118,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 43569,
+      "dst_port": 25530,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.210",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 24921,
+      "dst_port": 59684,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 53435,
+      "dst_port": 8499,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 26606,
+      "dst_port": 62390,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 54648,
+      "dst_port": 12055,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 54442,
+      "dst_port": 637,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "18.80.77.142",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 63227,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "66.111.147.199",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21041,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "215.207.86.72",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 34730,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.71",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 22835,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38553,
+      "dst_port": 63119,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 60424,
+      "dst_port": 54426,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 49438,
+      "dst_port": 37348,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "39.10.214.130",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 63129,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 63260,
+      "dst_port": 326,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.126.111",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 62940,
+      "dst_port": 5636,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "64.137.88.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 62495,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.147.201",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 19641,
+      "dst_port": 34100,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.17",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 43796,
+      "dst_port": 1035,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "127.117.41.93",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 56561,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 34847,
+      "dst_port": 7009,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 58911,
+      "dst_port": 62045,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.160",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 43472,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.113",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 10948,
+      "dst_port": 5459,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "99.150.243.81",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 56077,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.249",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12001,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.116",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 49832,
+      "dst_port": 9351,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "72.235.42.224",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43855,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 18253,
+      "dst_port": 58928,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "182.115.142.3",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 23157,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.150.56",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 36423,
+      "dst_port": 39294,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "227.208.49.26",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 29852,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.31",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 24622,
+      "dst_port": 38249,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.185",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 36697,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "8.66.150.174",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 25050,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "22.98.226.31",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 46304,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "92.174.57.87",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 20022,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 33526,
+      "dst_port": 42686,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 42506,
+      "dst_port": 50272,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 31335,
+      "dst_port": 19018,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.99.40",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 25213,
+      "dst_port": 50189,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 26015,
+      "dst_port": 14297,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 58414,
+      "dst_port": 65108,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "34.41.239.144",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 62445,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 62491,
+      "dst_port": 46109,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 41923,
+      "dst_port": 53763,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 30585,
+      "dst_port": 44188,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11372,
+      "dst_port": 58697,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "209.38.65.29",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 39781,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.203",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 20771,
+      "dst_port": 31463,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 29161,
+      "dst_port": 62078,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 39494,
+      "dst_port": 3894,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 39154,
+      "dst_port": 16455,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.198.130",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 45300,
+      "dst_port": 31494,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 41628,
+      "dst_port": 56517,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 30004,
+      "dst_port": 36183,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.77",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 48691,
+      "dst_port": 55039,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 10302,
+      "dst_port": 25592,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 60728,
+      "dst_port": 46207,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 10723,
+      "dst_port": 47727,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 49296,
+      "dst_port": 41123,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "42.217.109.32",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 44348,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 64775,
+      "dst_port": 65516,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 28148,
+      "dst_port": 40577,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 37956,
+      "dst_port": 64370,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.7",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 53089,
+      "dst_port": 17915,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.3.149",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 22821,
+      "dst_port": 34952,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.220.133",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 46623,
+      "dst_port": 42154,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 30804,
+      "dst_port": 60277,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "175.254.43.39",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58087,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58897,
+      "dst_port": 36197,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.32",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 25838,
+      "dst_port": 14808,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "182.16.226.181",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 48246,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.181",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54865,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "152.20.213.211",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 61179,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 34863,
+      "dst_port": 6984,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 16093,
+      "dst_port": 41831,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "132.137.111.76",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 33923,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.209.56",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 39922,
+      "dst_port": 1902,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19200,
+      "dst_port": 34997,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "151.127.10.239",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 47679,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 14765,
+      "dst_port": 31126,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "173.28.69.58",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11432,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "0.17.182.153",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 51177,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.81",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 48701,
+      "dst_port": 19042,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "17.211.90.166",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 44354,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.43",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 52918,
+      "dst_port": 19520,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19830,
+      "dst_port": 7987,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 27819,
+      "dst_port": 43899,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 45028,
+      "dst_port": 46867,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.13",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 39456,
+      "dst_port": 6937,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "145.14.178.7",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 35675,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "255.164.125.139",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 11508,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "165.12.60.194",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 44860,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "13.107.201.206",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 45750,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.238.168",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 35086,
+      "dst_port": 32599,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "135.241.190.57",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 60780,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "251.10.211.81",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 52247,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.36",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 62001,
+      "dst_port": 29725,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 16804,
+      "dst_port": 26966,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 23819,
+      "dst_port": 50447,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 50063,
+      "dst_port": 53469,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "201.171.241.37",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43801,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21222,
+      "dst_port": 53685,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 32851,
+      "dst_port": 35785,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 51668,
+      "dst_port": 45488,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "76.188.3.21",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 49368,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "103.90.138.23",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 34190,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "40.198.199.193",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32478,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.104",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 37507,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "91.215.14.36",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 38924,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 48193,
+      "dst_port": 26504,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 10288,
+      "dst_port": 50894,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28150,
+      "dst_port": 16223,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.44",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 23250,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 48656,
+      "dst_port": 45770,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "8.235.185.84",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 17721,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.163.168",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 38718,
+      "dst_port": 7521,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 44127,
+      "dst_port": 5070,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.114",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 31947,
+      "dst_port": 64563,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 60046,
+      "dst_port": 13098,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "11.94.241.140",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 11533,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 49049,
+      "dst_port": 42037,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 61038,
+      "dst_port": 16137,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 62320,
+      "dst_port": 44950,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 35283,
+      "dst_port": 19976,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "150.18.89.66",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 10055,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 63854,
+      "dst_port": 48293,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "51.62.10.39",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21160,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38937,
+      "dst_port": 6502,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "64.22.167.107",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 17297,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 25544,
+      "dst_port": 21869,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "176.231.184.174",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 46566,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.190.227",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 16957,
+      "dst_port": 42538,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 57629,
+      "dst_port": 54446,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.22.100",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 20240,
+      "dst_port": 5369,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 37288,
+      "dst_port": 28650,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 48036,
+      "dst_port": 52929,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 25451,
+      "dst_port": 16962,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 17153,
+      "dst_port": 35147,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 31057,
+      "dst_port": 63761,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.220.42",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 44348,
+      "dst_port": 27244,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 34605,
+      "dst_port": 45288,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 58591,
+      "dst_port": 49833,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "110.117.222.69",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 63147,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.95",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 16348,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.28.108",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 52798,
+      "dst_port": 44401,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.77.248",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 47740,
+      "dst_port": 24280,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 57174,
+      "dst_port": 10551,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 18299,
+      "dst_port": 10517,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 49416,
+      "dst_port": 45012,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "72.24.77.146",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 24530,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "163.244.124.222",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 25771,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 55311,
+      "dst_port": 26161,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "121.237.178.227",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 19912,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.230",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 40950,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "159.250.110.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 23415,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.173",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 17977,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 25522,
+      "dst_port": 32710,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.150",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 28493,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "211.17.73.145",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 60690,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.61",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 38948,
+      "dst_port": 62485,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.207",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 36720,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58194,
+      "dst_port": 54599,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.146",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 62608,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 33792,
+      "dst_port": 30400,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 33114,
+      "dst_port": 29828,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 46761,
+      "dst_port": 60243,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "141.248.237.103",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 40205,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.127",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 45321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "59.202.24.158",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 49239,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 62204,
+      "dst_port": 40689,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "253.247.175.188",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 37853,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.99",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 47056,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 16092,
+      "dst_port": 19853,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 15386,
+      "dst_port": 45702,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "253.68.176.185",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 19148,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 55460,
+      "dst_port": 33521,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "39.67.183.232",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 16363,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "149.159.36.49",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 25792,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38997,
+      "dst_port": 20982,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24029,
+      "dst_port": 62549,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 51224,
+      "dst_port": 48776,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32781,
+      "dst_port": 255,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "249.115.2.199",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43008,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 12918,
+      "dst_port": 51122,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.237",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 57506,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "140.167.221.118",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 62069,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.17",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 26513,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "255.88.126.128",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28578,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 35026,
+      "dst_port": 24709,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 25678,
+      "dst_port": 59815,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "170.240.147.116",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 60692,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "178.57.49.235",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 46306,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "41.224.200.207",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 30033,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 42603,
+      "dst_port": 45291,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.91",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 52932,
+      "dst_port": 19214,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.105",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 59965,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 10856,
+      "dst_port": 16446,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 16988,
+      "dst_port": 60136,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "243.88.45.193",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43178,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "15.43.224.131",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42528,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "135.228.17.225",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 27716,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.152",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 53955,
+      "dst_port": 34378,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 55327,
+      "dst_port": 41109,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "0.40.93.50",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 56951,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 54555,
+      "dst_port": 36636,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.152",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 40129,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 59234,
+      "dst_port": 4542,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.145.89",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 43755,
+      "dst_port": 10956,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.222.39",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 51271,
+      "dst_port": 7206,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.171",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 36592,
+      "dst_port": 51029,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "163.123.45.252",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 46060,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "238.41.223.112",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 44181,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 19566,
+      "dst_port": 24017,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 61371,
+      "dst_port": 57595,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 26357,
+      "dst_port": 18694,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 30918,
+      "dst_port": 16126,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 37241,
+      "dst_port": 5252,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 15325,
+      "dst_port": 54829,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "17.41.109.196",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 64917,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50843,
+      "dst_port": 54245,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "77.139.38.2",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 63461,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.173.51",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 38712,
+      "dst_port": 21336,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.195",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 44638,
+      "dst_port": 57683,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27694,
+      "dst_port": 2843,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 21947,
+      "dst_port": 44319,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 30813,
+      "dst_port": 2301,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 49927,
+      "dst_port": 33816,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "149.97.155.59",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 29033,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.57",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 35319,
+      "dst_port": 14484,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "138.186.91.213",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 51449,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 16367,
+      "dst_port": 38717,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 22804,
+      "dst_port": 56907,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 25027,
+      "dst_port": 30515,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 36463,
+      "dst_port": 25319,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 34007,
+      "dst_port": 50738,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "215.205.77.187",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 64445,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 26007,
+      "dst_port": 6787,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.13",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 49612,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.121",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 29514,
+      "dst_port": 36377,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "109.235.91.127",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11336,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 58937,
+      "dst_port": 13720,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "194.28.9.206",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 14875,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "207.82.249.162",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 17335,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "233.65.131.149",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 23467,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.97",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 11524,
+      "dst_port": 43776,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "7.70.205.203",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 36534,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.5.146",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 48901,
+      "dst_port": 64908,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "58.246.219.210",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42400,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 11880,
+      "dst_port": 45019,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 36052,
+      "dst_port": 30060,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "24.132.175.249",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 14887,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24667,
+      "dst_port": 36252,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "29.48.4.98",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 48912,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "205.129.36.14",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28370,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "214.92.60.138",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 24721,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 25104,
+      "dst_port": 22651,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 21271,
+      "dst_port": 8755,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 20156,
+      "dst_port": 2707,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.53",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 35840,
+      "dst_port": 12883,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 41358,
+      "dst_port": 10155,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "140.252.133.114",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 51235,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "231.146.193.229",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 53928,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 62144,
+      "dst_port": 58664,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 18826,
+      "dst_port": 58555,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "130.45.72.149",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 63351,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 34105,
+      "dst_port": 62680,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 18207,
+      "dst_port": 51975,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 42090,
+      "dst_port": 9732,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 18375,
+      "dst_port": 23501,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "161.237.211.253",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 10293,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.240",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 57524,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "152.230.219.214",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 19434,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 41510,
+      "dst_port": 163,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "211.50.57.109",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 13086,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.149",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 15666,
+      "dst_port": 63265,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33861,
+      "dst_port": 10925,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 63582,
+      "dst_port": 46588,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 13072,
+      "dst_port": 41840,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "97.103.199.165",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33552,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.31.174",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 45327,
+      "dst_port": 15231,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.227",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 28309,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "64.109.186.205",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 10175,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 34006,
+      "dst_port": 38796,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.247.39",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 23781,
+      "dst_port": 32870,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "118.206.56.203",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 35365,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "176.148.141.51",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 30279,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 41209,
+      "dst_port": 12406,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 56374,
+      "dst_port": 32204,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.95",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 57070,
+      "dst_port": 53133,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.120",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 21099,
+      "dst_port": 23143,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 15709,
+      "dst_port": 38293,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.32.101",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 46867,
+      "dst_port": 6073,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 49361,
+      "dst_port": 4762,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.150.199",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 64413,
+      "dst_port": 51851,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.9",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 12757,
+      "dst_port": 2376,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "187.71.226.8",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 50009,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "228.239.252.190",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 25795,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 14484,
+      "dst_port": 6769,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 26562,
+      "dst_port": 24195,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 16803,
+      "dst_port": 45356,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.64",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 23515,
+      "dst_port": 59995,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "131.29.206.233",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 49812,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.227",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 13291,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33418,
+      "dst_port": 40025,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 46041,
+      "dst_port": 56368,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 50215,
+      "dst_port": 5901,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "68.117.74.174",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 32501,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 64431,
+      "dst_port": 4140,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 23951,
+      "dst_port": 39642,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 55441,
+      "dst_port": 12797,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 39822,
+      "dst_port": 48324,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "223.91.53.201",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 39594,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "4.162.23.50",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 43564,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "116.254.45.81",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 46222,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38417,
+      "dst_port": 53763,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "57.99.4.3",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 58539,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.223",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 56532,
+      "dst_port": 38017,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 33912,
+      "dst_port": 4339,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.175",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 61722,
+      "dst_port": 20223,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 50218,
+      "dst_port": 4775,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 58396,
+      "dst_port": 4595,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "162.128.35.169",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 49119,
+      "dst_port": 23,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "215.182.18.200",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 25533,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "126.28.196.67",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 11722,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.209",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12154,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "216.34.17.176",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 59960,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 12295,
+      "dst_port": 46104,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 64661,
+      "dst_port": 17746,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.164",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 28056,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.149",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 27567,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "186.100.209.22",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 15207,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 64051,
+      "dst_port": 19607,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "13.229.100.125",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 28574,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "180.38.200.252",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32911,
+      "dst_port": 53,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "150.187.172.55",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 63796,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.253",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 58344,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 56417,
+      "dst_port": 56131,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "49.2.206.182",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 27184,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 38310,
+      "dst_port": 40939,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.107",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 42648,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 26945,
+      "dst_port": 25121,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 44719,
+      "dst_port": 27585,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "30.156.182.185",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 33103,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.68",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 61525,
+      "dst_port": 48719,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.191",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 43383,
+      "dst_port": 3936,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.135",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 64716,
+      "dst_port": 7976,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.156",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 45992,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 34645,
+      "dst_port": 37382,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 32461,
+      "dst_port": 35000,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.145",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 36163,
+      "dst_port": 10145,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 52769,
+      "dst_port": 27716,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33438,
+      "dst_port": 27329,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "50.25.90.19",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 14201,
+      "dst_port": 443,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.30",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 52596,
+      "dst_port": 62815,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 12101,
+      "dst_port": 28080,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 47898,
+      "dst_port": 9849,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.104.44",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 28161,
+      "dst_port": 55186,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 27199,
+      "dst_port": 26333,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 44111,
+      "dst_port": 12948,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 27614,
+      "dst_port": 1361,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 21825,
+      "dst_port": 50197,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.225",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 57364,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 23382,
+      "dst_port": 56484,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 28737,
+      "dst_port": 31581,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.70",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 47327,
+      "dst_port": 50926,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.251.114",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 36913,
+      "dst_port": 16703,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "203.0.113.105",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 20511,
+      "dst_port": 54771,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 57179,
+      "dst_port": 63671,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "203.0.113.94",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 61491,
+      "dst_port": 20064,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.232.229",
+      "dst_ip": "10.10.10.1",
+      "protocol": "icmp",
+      "src_port": 39267,
+      "dst_port": 24894,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "198.51.100.42",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 12345,
+      "dst_port": 445,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 31389,
+      "dst_port": 42572,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 63607,
+      "dst_port": 30446,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "10.0.0.5",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 54321,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 35720,
+      "dst_port": 10539,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "159.64.164.213",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 13432,
+      "dst_port": 123,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "192.168.1.50",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 50123,
+      "dst_port": 3306,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "tcp",
+      "src_port": 33871,
+      "dst_port": 5818,
+      "expected": "DROP"
+    },
+    {
+      "src_ip": "192.168.1.226",
+      "dst_ip": "192.168.1.100",
+      "protocol": "tcp",
+      "src_port": 45420,
+      "dst_port": 22,
+      "expected": "ACCEPT"
+    },
+    {
+      "src_ip": "10.10.10.2",
+      "dst_ip": "10.10.10.1",
+      "protocol": "udp",
+      "src_port": 62245,
+      "dst_port": 34268,
+      "expected": "DROP"
+    }
+  ]
+}

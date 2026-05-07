@@ -1,0 +1,34 @@
+{
+    "test_config": {
+        "iptables_rules": "firewall_rules10_final.txt",
+        "ebpf_model_csv": "datasets_final2/dataset10_final_0.5.csv",
+        "test_packets": 10000,
+        "output_report": "validation_report.json"
+    },
+    "results": {
+        "total_packets": 10000,
+        "matches": 9987,
+        "mismatches": 13,
+        "agreement_rate": 0.9987,
+        "confusion_matrix": [
+            [
+                3702,
+                4
+            ],
+            [
+                9,
+                6285
+            ]
+        ]
+    },
+    "per_class_metrics": {
+        "DROP": {
+            "precision": 0.9975747776879548,
+            "recall": 0.9989206691851052
+        },
+        "ACCEPT": {
+            "precision": 0.9993639688344729,
+            "recall": 0.9985700667302193
+        }
+    }
+}

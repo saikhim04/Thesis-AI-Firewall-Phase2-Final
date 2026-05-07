@@ -1,0 +1,51 @@
+-A INPUT -p tcp -s 192.168.1.50/32 -d 192.168.1.100/32 --sport 50000 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 192.168.1.51/32 -d 192.168.1.100/32 --sport 50001 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 192.168.1.52/32 -d 192.168.1.100/32 --sport 50002 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 192.168.1.53/32 -d 192.168.1.100/32 --sport 50003 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 192.168.1.54/32 -d 192.168.1.100/32 --sport 50004 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 192.168.1.0/24 --dport 3306 -j ACCEPT
+-A INPUT -p tcp -s 10.0.0.0/8 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 192.168.0.0/16 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 192.168.0.0/16 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 10.0.0.0/8 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 192.168.1.0/24 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 10.0.0.0/8 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 192.168.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 172.16.0.0/12 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 172.16.0.0/12 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 172.16.0.0/12 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 10.0.0.0/8 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 172.16.0.0/12 --dport 8080 -j ACCEPT
+-A INPUT -p udp -s 192.168.0.0/16 --dport 123 -j ACCEPT
+-A INPUT -p tcp -s 192.168.1.0/24 --dport 8080 -j ACCEPT
+-A INPUT -p udp -s 192.168.0.0/16 --dport 123 -j ACCEPT
+-A INPUT -p tcp -s 192.168.1.0/24 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 10.0.0.0/8 --dport 123 -j ACCEPT
+-A INPUT -p udp -s 192.168.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 10.0.0.0/8 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 23 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 135 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 135 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 445 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 23 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 445 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 445 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 445 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 445 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 21 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 3389 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 445 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 23 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 23 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 135 -j DROP
+-A INPUT -p icmp -s 192.168.0.0/16 -j DROP
+-A INPUT -p icmp -s 172.16.0.0/12 -j DROP
+-A INPUT -p icmp -s 192.168.0.0/16 -j ACCEPT
+-A INPUT -p icmp -s 192.168.1.0/24 -j ACCEPT
+-A INPUT -p icmp -s 172.16.0.0/12 -j ACCEPT
+-A INPUT -p udp -s 192.168.1.0/24 --dport 53 -j DROP
+-A INPUT -p tcp -s 192.168.1.0/24 --dport 53 -j DROP
+-A INPUT -p udp -s 192.168.0.0/16 --dport 23 -j ACCEPT
+-A INPUT -p udp -s 10.0.0.0/8 --dport 443 -j DROP
+-A INPUT -p tcp -s 172.16.0.0/12 --dport 445 -j DROP
+-A INPUT -j DROP

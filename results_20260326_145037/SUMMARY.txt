@@ -1,0 +1,23 @@
+Firewall Test Summary
+=====================
+Date: Thu Mar 26 02:52:27 PM +07 2026
+Total Duration: 110 seconds
+Server IP: 10.99.99.1
+Client IP: 10.99.99.2
+
+Test Configuration:
+
+Test 1:
+  - iptables Rules: firewall_rules10_final.txt
+  - eBPF File: ebpf/ai_firewall_10_r05.c
+  - Dataset: datasets_final3/dataset10_final_1.0_raw.csv
+
+Test 2:
+  - iptables Rules: firewall_rules50_final.txt
+  - eBPF File: ebpf/ai_firewall_50_r05.c
+  - Dataset: datasets_final3/dataset50_final_1.0_raw.csv
+
+Test 3:
+  - iptables Rules: firewall_rules100_final.txt
+  - eBPF File: ebpf/ai_firewall_100_r05.c
+  - Dataset: datasets_final3/dataset100_final_1.0_raw.csv

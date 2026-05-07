@@ -1,0 +1,16 @@
+*.mp4
+*.zip
+*.tar.gz
+*.h5
+*.pt
+*.csv
+
+node_modules/
+venv/
+env/
+__pycache__/
+
+database.sqlite3
+large_dataset.csv
+
+.env

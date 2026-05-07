@@ -1,0 +1,142 @@
+{
+    "configuration": {
+        "method": "Balanced (Nested + Near-miss + Background)",
+        "target_packets": {
+            "0.5": 500000,
+            "1.0": 1000000
+        },
+        "traffic_distribution": {
+            "targeted": 0.7,
+            "near_miss": 0.2,
+            "background": 0.1
+        },
+        "r_values": [
+            0.5,
+            1.0
+        ],
+        "weight_config": {
+            "ip_weight": 0.5,
+            "port_weight": 1.5,
+            "protocol_weight": 2.0
+        },
+        "max_packets_per_rule": {
+            "0.5": 50000,
+            "1.0": 50000
+        }
+    },
+    "datasets": [
+        "dataset10_final",
+        "dataset50_final",
+        "dataset100_final"
+    ],
+    "results": {
+        "dataset10_final": {
+            "0.5": {
+                "R": 0.5,
+                "packets": 500000,
+                "targeted": 350000,
+                "near_miss": 100000,
+                "background": 50000,
+                "theoretical_combinations": 31265,
+                "coverage": 1119.4626579241965,
+                "generation_time": 18.65567445755005,
+                "accuracy": 0.9056,
+                "train_time": 0.09792661666870117,
+                "label_distribution": {
+                    "0": 412195,
+                    "1": 87805
+                }
+            },
+            "1.0": {
+                "R": 1.0,
+                "packets": 1000000,
+                "targeted": 700000,
+                "near_miss": 200000,
+                "background": 100000,
+                "theoretical_combinations": 525967,
+                "coverage": 133.0881975485154,
+                "generation_time": 41.930965423583984,
+                "accuracy": 0.8432,
+                "train_time": 0.08675909042358398,
+                "label_distribution": {
+                    "0": 658581,
+                    "1": 341419
+                }
+            }
+        },
+        "dataset50_final": {
+            "0.5": {
+                "R": 0.5,
+                "packets": 500000,
+                "targeted": 350000,
+                "near_miss": 100000,
+                "background": 50000,
+                "theoretical_combinations": 62573,
+                "coverage": 559.3466830741694,
+                "generation_time": 32.79332876205444,
+                "accuracy": 0.9672,
+                "train_time": 0.0762476921081543,
+                "label_distribution": {
+                    "0": 431387,
+                    "1": 68613
+                }
+            },
+            "1.0": {
+                "R": 1.0,
+                "packets": 1000000,
+                "targeted": 700000,
+                "near_miss": 200000,
+                "background": 100000,
+                "theoretical_combinations": 911909,
+                "coverage": 76.76204533566397,
+                "generation_time": 85.62076663970947,
+                "accuracy": 0.9674,
+                "train_time": 0.0727226734161377,
+                "label_distribution": {
+                    "0": 848543,
+                    "1": 151457
+                }
+            }
+        },
+        "dataset100_final": {
+            "0.5": {
+                "R": 0.5,
+                "packets": 500000,
+                "targeted": 350000,
+                "near_miss": 100000,
+                "background": 50000,
+                "theoretical_combinations": 126481,
+                "coverage": 276.72140479597726,
+                "generation_time": 46.68031930923462,
+                "accuracy": 0.9517,
+                "train_time": 0.07204294204711914,
+                "label_distribution": {
+                    "0": 446574,
+                    "1": 53426
+                }
+            },
+            "1.0": {
+                "R": 1.0,
+                "packets": 1000000,
+                "targeted": 700000,
+                "near_miss": 200000,
+                "background": 100000,
+                "theoretical_combinations": 1998808,
+                "coverage": 35.02087243997423,
+                "generation_time": 124.21198320388794,
+                "accuracy": 0.9505,
+                "train_time": 0.07267642021179199,
+                "label_distribution": {
+                    "0": 889318,
+                    "1": 110682
+                }
+            }
+        }
+    },
+    "best_ratios": {
+        "dataset10_final": 0.5,
+        "dataset50_final": 0.5,
+        "dataset100_final": 0.5
+    },
+    "total_time_minutes": 5.912675988674164
+}

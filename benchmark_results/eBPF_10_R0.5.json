@@ -1,0 +1,17 @@
+{
+  "name": "eBPF_10_R0.5",
+  "type": "eBPF",
+  "model": "ebpf/ai_firewall_10_r05.c",
+  "rules": "firewall_rules10_final.txt",
+  "packets_sent": 0,
+  "packets_processed": 0,
+  "correct_decisions": 0,
+  "accuracy_percent": 0,
+  "elapsed_time": 30.39225959777832,
+  "throughput_pps": 0.0,
+  "expected_accept": 0,
+  "expected_drop": 0,
+  "actual_accept": 0,
+  "actual_drop": 0,
+  "timestamp": "2026-03-26T00:04:59.904781"
+}

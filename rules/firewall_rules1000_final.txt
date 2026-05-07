@@ -1,0 +1,1001 @@
+-A INPUT -p tcp -s 81.89.237.103/32 -d 43.43.85.94/32 --sport 35153 --dport 30627 -j ACCEPT
+-A INPUT -p tcp -s 194.175.116.87/32 -d 175.204.243.163/32 --sport 21405 --dport 62448 -j ACCEPT
+-A INPUT -p tcp -s 204.176.52.33/32 -d 121.164.16.246/32 --sport 52982 --dport 46978 -j ACCEPT
+-A INPUT -p tcp -s 21.70.155.150/32 -d 75.241.77.76/32 --sport 50677 --dport 54367 -j DROP
+-A INPUT -p tcp -s 118.76.233.117/32 -d 64.247.210.191/32 --sport 38632 --dport 60731 -j ACCEPT
+-A INPUT -p tcp -s 5.212.167.244/32 -d 163.250.86.192/32 --sport 9872 --dport 22029 -j ACCEPT
+-A INPUT -p tcp -s 207.144.159.26/32 -d 26.5.235.252/32 --sport 5529 --dport 21426 -j ACCEPT
+-A INPUT -p tcp -s 108.118.155.85/32 -d 73.120.67.26/32 --sport 16710 --dport 2264 -j ACCEPT
+-A INPUT -p tcp -s 185.243.239.191/32 -d 141.210.246.154/32 --sport 19380 --dport 14869 -j DROP
+-A INPUT -p tcp -s 80.45.144.83/32 -d 116.235.69.94/32 --sport 8578 --dport 6149 -j DROP
+-A INPUT -p tcp -s 211.62.16.202/32 -d 63.23.202.117/32 --sport 30444 --dport 12440 -j ACCEPT
+-A INPUT -p tcp -s 6.49.130.185/32 -d 56.104.78.152/32 --sport 27318 --dport 34867 -j ACCEPT
+-A INPUT -p tcp -s 21.112.122.102/32 -d 115.91.155.1/32 --sport 20064 --dport 13299 -j ACCEPT
+-A INPUT -p tcp -s 65.137.83.242/32 -d 23.147.247.224/32 --sport 8859 --dport 56287 -j ACCEPT
+-A INPUT -p tcp -s 189.194.253.157/32 -d 54.35.249.240/32 --sport 2307 --dport 16003 -j ACCEPT
+-A INPUT -p tcp -s 216.18.207.241/32 -d 179.35.210.238/32 --sport 26349 --dport 9764 -j DROP
+-A INPUT -p tcp -s 57.33.163.176/32 -d 52.201.181.153/32 --sport 64492 --dport 13502 -j ACCEPT
+-A INPUT -p tcp -s 147.81.137.212/32 -d 217.201.4.245/32 --sport 44117 --dport 40161 -j DROP
+-A INPUT -p tcp -s 146.5.16.166/32 -d 109.184.248.80/32 --sport 38677 --dport 50869 -j DROP
+-A INPUT -p tcp -s 51.129.184.186/32 -d 4.107.35.19/32 --sport 5435 --dport 16780 -j ACCEPT
+-A INPUT -p tcp -s 28.202.179.95/32 -d 94.136.83.211/32 --sport 6615 --dport 62971 -j ACCEPT
+-A INPUT -p tcp -s 222.85.207.1/32 -d 164.221.140.200/32 --sport 23001 --dport 39595 -j DROP
+-A INPUT -p tcp -s 168.67.84.11/32 -d 54.213.29.5/32 --sport 33449 --dport 17981 -j DROP
+-A INPUT -p tcp -s 211.162.84.17/32 -d 68.194.98.205/32 --sport 15204 --dport 7438 -j ACCEPT
+-A INPUT -p tcp -s 100.59.218.25/32 -d 176.89.131.203/32 --sport 61457 --dport 50945 -j ACCEPT
+-A INPUT -p tcp -s 40.150.55.144/32 -d 127.242.50.254/32 --sport 25606 --dport 55106 -j DROP
+-A INPUT -p tcp -s 48.235.216.161/32 -d 34.10.190.225/32 --sport 29481 --dport 19829 -j DROP
+-A INPUT -p tcp -s 80.195.26.58/32 -d 131.62.94.201/32 --sport 44418 --dport 15805 -j ACCEPT
+-A INPUT -p tcp -s 93.225.163.80/32 -d 3.127.3.241/32 --sport 62845 --dport 13238 -j DROP
+-A INPUT -p tcp -s 204.104.123.236/32 -d 9.156.173.173/32 --sport 45227 --dport 61818 -j DROP
+-A INPUT -p tcp -s 183.126.121.121/32 -d 3.249.96.6/32 --sport 22198 --dport 40196 -j ACCEPT
+-A INPUT -p tcp -s 124.215.135.208/32 -d 90.167.203.54/32 --sport 4723 --dport 55979 -j DROP
+-A INPUT -p tcp -s 141.182.237.128/32 -d 154.84.255.84/32 --sport 12159 --dport 23601 -j ACCEPT
+-A INPUT -p tcp -s 151.102.234.232/32 -d 29.122.216.138/32 --sport 47995 --dport 7488 -j DROP
+-A INPUT -p tcp -s 48.188.68.73/32 -d 215.240.172.226/32 --sport 26450 --dport 18865 -j ACCEPT
+-A INPUT -p tcp -s 198.180.142.136/32 -d 160.233.34.57/32 --sport 6297 --dport 29150 -j ACCEPT
+-A INPUT -p tcp -s 104.196.78.72/32 -d 211.126.137.148/32 --sport 22958 --dport 54927 -j ACCEPT
+-A INPUT -p tcp -s 183.76.0.203/32 -d 108.10.139.78/32 --sport 19457 --dport 6867 -j DROP
+-A INPUT -p tcp -s 194.50.115.237/32 -d 201.39.64.213/32 --sport 946 --dport 6659 -j ACCEPT
+-A INPUT -p tcp -s 136.78.201.55/32 -d 95.102.147.120/32 --sport 61365 --dport 29976 -j ACCEPT
+-A INPUT -p tcp -s 93.178.250.205/32 -d 159.245.40.123/32 --sport 54237 --dport 36522 -j ACCEPT
+-A INPUT -p tcp -s 44.86.91.75/32 -d 107.175.122.43/32 --sport 2093 --dport 63378 -j ACCEPT
+-A INPUT -p tcp -s 54.5.200.77/32 -d 37.38.165.107/32 --sport 15049 --dport 16843 -j DROP
+-A INPUT -p tcp -s 84.246.160.97/32 -d 12.5.187.217/32 --sport 27309 --dport 6790 -j ACCEPT
+-A INPUT -p tcp -s 139.146.190.173/32 -d 216.184.192.60/32 --sport 50365 --dport 12903 -j ACCEPT
+-A INPUT -p tcp -s 97.77.72.49/32 -d 107.35.23.57/32 --sport 45271 --dport 52625 -j DROP
+-A INPUT -p tcp -s 191.177.224.154/32 -d 136.166.39.236/32 --sport 36972 --dport 38788 -j DROP
+-A INPUT -p tcp -s 54.198.49.4/32 -d 134.132.123.236/32 --sport 29185 --dport 11933 -j ACCEPT
+-A INPUT -p tcp -s 17.145.119.184/32 -d 19.2.172.15/32 --sport 14876 --dport 34201 -j DROP
+-A INPUT -p tcp -s 86.155.75.190/32 -d 191.147.81.193/32 --sport 33268 --dport 35712 -j ACCEPT
+-A INPUT -p tcp -s 44.84.100.59/32 -d 67.122.121.94/32 --sport 40070 --dport 9311 -j ACCEPT
+-A INPUT -p tcp -s 104.231.179.111/32 -d 36.178.233.25/32 --sport 25649 --dport 63360 -j ACCEPT
+-A INPUT -p tcp -s 79.160.87.221/32 -d 157.142.134.86/32 --sport 63296 --dport 19368 -j ACCEPT
+-A INPUT -p tcp -s 49.146.39.155/32 -d 159.196.14.237/32 --sport 7598 --dport 6761 -j ACCEPT
+-A INPUT -p tcp -s 207.85.215.132/32 -d 85.107.12.52/32 --sport 35338 --dport 62135 -j DROP
+-A INPUT -p tcp -s 34.129.96.7/32 -d 101.59.147.199/32 --sport 54651 --dport 41305 -j DROP
+-A INPUT -p tcp -s 201.251.183.165/32 -d 187.39.223.10/32 --sport 5769 --dport 37554 -j DROP
+-A INPUT -p tcp -s 129.34.99.242/32 -d 124.168.168.24/32 --sport 35431 --dport 42545 -j ACCEPT
+-A INPUT -p tcp -s 63.149.3.173/32 -d 113.197.31.172/32 --sport 5156 --dport 25958 -j ACCEPT
+-A INPUT -p tcp -s 23.223.140.119/32 -d 41.88.247.233/32 --sport 24640 --dport 27445 -j ACCEPT
+-A INPUT -p tcp -s 41.183.205.233/32 -d 115.42.43.16/32 --sport 5215 --dport 63582 -j ACCEPT
+-A INPUT -p tcp -s 169.100.38.82/32 -d 201.65.87.104/32 --sport 12530 --dport 9472 -j ACCEPT
+-A INPUT -p tcp -s 41.175.170.115/32 -d 141.219.66.43/32 --sport 46466 --dport 47967 -j ACCEPT
+-A INPUT -p tcp -s 57.65.215.187/32 -d 182.218.209.54/32 --sport 42306 --dport 60985 -j DROP
+-A INPUT -p tcp -s 19.121.214.206/32 -d 102.195.70.110/32 --sport 37708 --dport 13452 -j DROP
+-A INPUT -p tcp -s 121.209.113.76/32 -d 94.205.193.197/32 --sport 27576 --dport 35738 -j ACCEPT
+-A INPUT -p tcp -s 196.135.1.157/32 -d 178.183.244.38/32 --sport 59122 --dport 48272 -j DROP
+-A INPUT -p tcp -s 179.234.14.83/32 -d 53.138.228.248/32 --sport 35950 --dport 45491 -j DROP
+-A INPUT -p tcp -s 3.55.3.164/32 -d 205.27.55.199/32 --sport 56213 --dport 17974 -j DROP
+-A INPUT -p tcp -s 154.15.103.234/32 -d 207.58.179.102/32 --sport 59649 --dport 50893 -j DROP
+-A INPUT -p tcp -s 69.149.84.97/32 -d 70.34.12.1/32 --sport 11146 --dport 52409 -j ACCEPT
+-A INPUT -p tcp -s 1.248.33.39/32 -d 48.196.117.158/32 --sport 36753 --dport 16376 -j DROP
+-A INPUT -p tcp -s 84.87.227.39/32 -d 63.161.254.253/32 --sport 44055 --dport 8274 -j DROP
+-A INPUT -p tcp -s 46.217.91.222/32 -d 82.15.160.93/32 --sport 54005 --dport 57224 -j ACCEPT
+-A INPUT -p tcp -s 6.215.102.140/32 -d 107.114.22.219/32 --sport 4554 --dport 31078 -j ACCEPT
+-A INPUT -p tcp -s 32.38.108.15/32 -d 97.244.76.139/32 --sport 44243 --dport 47213 -j ACCEPT
+-A INPUT -p tcp -s 78.220.33.3/32 -d 103.50.27.8/32 --sport 53217 --dport 20381 -j DROP
+-A INPUT -p tcp -s 123.31.199.196/32 -d 61.49.35.172/32 --sport 37725 --dport 61842 -j DROP
+-A INPUT -p tcp -s 179.204.36.242/32 -d 194.248.198.6/32 --sport 18087 --dport 22049 -j ACCEPT
+-A INPUT -p tcp -s 35.223.158.246/32 -d 197.248.11.60/32 --sport 29765 --dport 10420 -j DROP
+-A INPUT -p tcp -s 16.41.119.236/32 -d 9.231.198.15/32 --sport 1118 --dport 1814 -j ACCEPT
+-A INPUT -p tcp -s 220.222.42.49/32 -d 162.90.243.216/32 --sport 58871 --dport 23024 -j ACCEPT
+-A INPUT -p tcp -s 170.252.97.143/32 -d 123.220.172.167/32 --sport 43588 --dport 14733 -j DROP
+-A INPUT -p tcp -s 10.120.66.131/32 -d 116.33.139.75/32 --sport 20500 --dport 2573 -j ACCEPT
+-A INPUT -p tcp -s 7.81.16.158/32 -d 115.250.181.231/32 --sport 41933 --dport 7025 -j DROP
+-A INPUT -p tcp -s 79.173.255.114/32 -d 220.177.47.245/32 --sport 12609 --dport 18173 -j ACCEPT
+-A INPUT -p tcp -s 53.180.213.219/32 -d 99.157.168.205/32 --sport 37411 --dport 63480 -j ACCEPT
+-A INPUT -p tcp -s 37.47.104.169/32 -d 72.159.244.192/32 --sport 54545 --dport 46397 -j ACCEPT
+-A INPUT -p tcp -s 199.3.132.13/32 -d 1.94.142.235/32 --sport 37890 --dport 22044 -j DROP
+-A INPUT -p tcp -s 13.81.120.30/32 -d 162.62.215.200/32 --sport 30066 --dport 22294 -j ACCEPT
+-A INPUT -p tcp -s 86.64.148.176/32 -d 156.5.154.92/32 --sport 27759 --dport 55990 -j ACCEPT
+-A INPUT -p tcp -s 141.195.60.168/32 -d 26.6.173.135/32 --sport 23263 --dport 11005 -j ACCEPT
+-A INPUT -p tcp -s 177.29.158.31/32 -d 35.34.156.224/32 --sport 22942 --dport 26953 -j ACCEPT
+-A INPUT -p tcp -s 42.248.45.15/32 -d 213.169.63.250/32 --sport 64458 --dport 40942 -j DROP
+-A INPUT -p tcp -s 128.29.130.128/32 -d 96.13.15.246/32 --sport 11361 --dport 1550 -j DROP
+-A INPUT -p tcp -s 215.20.93.180/32 -d 199.87.244.127/32 --sport 7869 --dport 20372 -j DROP
+-A INPUT -p tcp -s 84.181.15.175/32 -d 151.35.62.188/32 --sport 14934 --dport 21506 -j DROP
+-A INPUT -p tcp -s 108.67.158.181/32 -d 200.170.101.12/32 --sport 22902 --dport 163 -j DROP
+-A INPUT -p tcp -s 77.242.227.141/32 -d 121.215.104.8/32 --sport 10257 --dport 14184 -j ACCEPT
+-A INPUT -p tcp -s 40.204.222.45/32 -d 73.82.226.52/32 --sport 62147 --dport 40900 -j DROP
+-A INPUT -p tcp -s 44.32.115.155/32 -d 137.55.223.19/32 --sport 9184 --dport 10399 -j DROP
+-A INPUT -p tcp -s 171.41.169.243/32 -d 20.174.100.175/32 --sport 30299 --dport 4227 -j DROP
+-A INPUT -p tcp -s 191.209.116.193/32 -d 156.110.194.87/32 --sport 31204 --dport 27124 -j DROP
+-A INPUT -p tcp -s 148.254.108.89/32 -d 197.101.47.194/32 --sport 50180 --dport 54646 -j DROP
+-A INPUT -p tcp -s 28.237.106.205/32 -d 57.232.26.131/32 --sport 58257 --dport 1000 -j DROP
+-A INPUT -p tcp -s 59.1.150.63/32 -d 10.4.235.49/32 --sport 10193 --dport 21151 -j ACCEPT
+-A INPUT -p tcp -s 128.98.103.54/32 -d 21.96.181.202/32 --sport 7687 --dport 25037 -j ACCEPT
+-A INPUT -p tcp -s 98.186.33.207/32 -d 56.115.69.119/32 --sport 65153 --dport 61464 -j ACCEPT
+-A INPUT -p tcp -s 69.63.44.131/32 -d 87.6.159.93/32 --sport 2533 --dport 60300 -j DROP
+-A INPUT -p tcp -s 94.109.182.218/32 -d 136.137.76.43/32 --sport 54922 --dport 15708 -j ACCEPT
+-A INPUT -p tcp -s 196.61.254.45/32 -d 148.244.13.236/32 --sport 57118 --dport 40048 -j ACCEPT
+-A INPUT -p tcp -s 46.151.70.155/32 -d 25.121.183.69/32 --sport 43433 --dport 33886 -j ACCEPT
+-A INPUT -p tcp -s 40.156.244.229/32 -d 32.145.124.100/32 --sport 61407 --dport 62317 -j DROP
+-A INPUT -p tcp -s 73.204.199.45/32 -d 135.45.101.102/32 --sport 936 --dport 64352 -j ACCEPT
+-A INPUT -p tcp -s 35.191.122.26/32 -d 125.232.241.88/32 --sport 25516 --dport 6106 -j DROP
+-A INPUT -p tcp -s 88.109.57.12/32 -d 79.98.169.210/32 --sport 15912 --dport 24554 -j ACCEPT
+-A INPUT -p tcp -s 183.178.211.142/32 -d 37.234.83.112/32 --sport 28579 --dport 52957 -j DROP
+-A INPUT -p tcp -s 30.123.125.84/32 -d 174.144.12.235/32 --sport 5976 --dport 695 -j DROP
+-A INPUT -p tcp -s 66.180.112.147/32 -d 34.61.224.208/32 --sport 60888 --dport 59204 -j DROP
+-A INPUT -p tcp -s 112.45.5.186/32 -d 110.100.138.190/32 --sport 54925 --dport 4550 -j ACCEPT
+-A INPUT -p tcp -s 104.244.49.204/32 -d 107.123.129.134/32 --sport 27956 --dport 64806 -j DROP
+-A INPUT -p tcp -s 121.200.222.145/32 -d 194.155.60.52/32 --sport 53833 --dport 26688 -j ACCEPT
+-A INPUT -p tcp -s 114.140.108.159/32 -d 17.183.31.253/32 --sport 45244 --dport 7629 -j ACCEPT
+-A INPUT -p tcp -s 184.227.113.29/32 -d 170.119.99.68/32 --sport 20098 --dport 41659 -j DROP
+-A INPUT -p tcp -s 121.19.61.43/32 -d 160.39.189.233/32 --sport 16904 --dport 16272 -j DROP
+-A INPUT -p tcp -s 1.12.43.78/32 -d 182.162.230.98/32 --sport 43941 --dport 31054 -j DROP
+-A INPUT -p tcp -s 58.148.115.146/32 -d 117.241.246.141/32 --sport 9075 --dport 35568 -j ACCEPT
+-A INPUT -p tcp -s 13.105.152.11/32 -d 16.122.39.72/32 --sport 42150 --dport 2813 -j DROP
+-A INPUT -p tcp -s 190.241.240.122/32 -d 146.152.86.129/32 --sport 48230 --dport 45276 -j DROP
+-A INPUT -p tcp -s 110.35.138.87/32 -d 223.237.129.137/32 --sport 29490 --dport 39334 -j ACCEPT
+-A INPUT -p tcp -s 88.236.193.42/32 -d 199.219.237.156/32 --sport 14203 --dport 26625 -j DROP
+-A INPUT -p tcp -s 215.104.177.78/32 -d 31.85.15.57/32 --sport 25181 --dport 8867 -j DROP
+-A INPUT -p tcp -s 88.207.43.195/32 -d 195.250.117.129/32 --sport 26879 --dport 3079 -j ACCEPT
+-A INPUT -p tcp -s 176.37.97.156/32 -d 169.80.22.200/32 --sport 43490 --dport 52279 -j DROP
+-A INPUT -p tcp -s 134.134.35.65/32 -d 97.187.253.13/32 --sport 16531 --dport 52984 -j ACCEPT
+-A INPUT -p tcp -s 201.80.226.226/32 -d 200.33.110.14/32 --sport 50652 --dport 2106 -j ACCEPT
+-A INPUT -p tcp -s 122.74.249.164/32 -d 147.13.96.199/32 --sport 34740 --dport 42280 -j ACCEPT
+-A INPUT -p tcp -s 77.211.148.199/32 -d 5.44.95.22/32 --sport 27622 --dport 29339 -j DROP
+-A INPUT -p tcp -s 206.64.139.250/32 -d 70.167.113.149/32 --sport 6136 --dport 13020 -j DROP
+-A INPUT -p tcp -s 29.39.138.12/32 -d 149.88.131.1/32 --sport 1336 --dport 63872 -j ACCEPT
+-A INPUT -p tcp -s 208.139.131.105/32 -d 56.94.22.120/32 --sport 25437 --dport 35763 -j DROP
+-A INPUT -p tcp -s 60.68.111.138/32 -d 221.139.133.254/32 --sport 7466 --dport 7853 -j DROP
+-A INPUT -p tcp -s 3.202.133.247/32 -d 173.79.134.132/32 --sport 12943 --dport 26875 -j DROP
+-A INPUT -p tcp -s 140.211.229.151/32 -d 130.145.71.144/32 --sport 3077 --dport 54340 -j ACCEPT
+-A INPUT -p tcp -s 163.29.100.236/32 -d 60.204.241.57/32 --sport 44463 --dport 65484 -j ACCEPT
+-A INPUT -p tcp -s 22.81.123.67/32 -d 196.113.185.16/32 --sport 40816 --dport 23003 -j ACCEPT
+-A INPUT -p tcp -s 128.122.201.52/32 -d 94.45.106.70/32 --sport 44809 --dport 8145 -j DROP
+-A INPUT -p tcp -s 15.207.250.100/32 -d 17.20.212.24/32 --sport 16073 --dport 5919 -j ACCEPT
+-A INPUT -p tcp -s 182.26.206.59/32 -d 36.45.227.196/32 --sport 36282 --dport 29130 -j ACCEPT
+-A INPUT -p tcp -s 42.63.201.192/32 -d 110.249.113.194/32 --sport 52595 --dport 60482 -j DROP
+-A INPUT -p tcp -s 50.83.77.55/32 -d 88.235.66.30/32 --sport 37947 --dport 54345 -j DROP
+-A INPUT -p tcp -s 197.166.51.126/32 -d 120.126.192.137/32 --sport 23980 --dport 47153 -j DROP
+-A INPUT -p tcp -s 85.138.239.124/32 -d 128.140.57.38/32 --sport 35805 --dport 24915 -j DROP
+-A INPUT -p tcp -s 42.109.131.226/32 -d 177.218.142.2/32 --sport 42505 --dport 33706 -j ACCEPT
+-A INPUT -p tcp -s 19.226.216.149/32 -d 171.71.63.46/32 --sport 26892 --dport 14008 -j ACCEPT
+-A INPUT -p tcp -s 55.116.138.197/32 -d 47.220.183.68/32 --sport 56426 --dport 15562 -j DROP
+-A INPUT -p tcp -s 55.79.96.6/32 -d 28.38.6.161/32 --sport 15109 --dport 35513 -j DROP
+-A INPUT -p tcp -s 43.84.181.234/32 -d 30.40.63.72/32 --sport 47892 --dport 18149 -j ACCEPT
+-A INPUT -p tcp -s 120.28.7.204/32 -d 44.48.3.41/32 --sport 33756 --dport 41382 -j ACCEPT
+-A INPUT -p tcp -s 217.209.133.185/32 -d 207.143.95.16/32 --sport 48967 --dport 847 -j ACCEPT
+-A INPUT -p tcp -s 3.202.71.91/32 -d 206.124.112.169/32 --sport 65192 --dport 22183 -j DROP
+-A INPUT -p tcp -s 48.35.159.101/32 -d 159.150.117.91/32 --sport 47259 --dport 63257 -j ACCEPT
+-A INPUT -p tcp -s 215.185.22.190/32 -d 213.146.100.82/32 --sport 60473 --dport 54501 -j ACCEPT
+-A INPUT -p tcp -s 144.167.16.189/32 -d 137.93.112.233/32 --sport 46615 --dport 21749 -j DROP
+-A INPUT -p tcp -s 59.158.74.122/32 -d 39.103.54.22/32 --sport 54093 --dport 61686 -j ACCEPT
+-A INPUT -p tcp -s 93.66.146.86/32 -d 120.181.112.157/32 --sport 27093 --dport 47428 -j ACCEPT
+-A INPUT -p tcp -s 112.221.82.64/32 -d 20.138.166.168/32 --sport 24954 --dport 3930 -j DROP
+-A INPUT -p tcp -s 141.74.73.231/32 -d 37.81.197.220/32 --sport 8742 --dport 7179 -j DROP
+-A INPUT -p tcp -s 196.46.254.72/32 -d 8.132.251.46/32 --sport 12157 --dport 4448 -j ACCEPT
+-A INPUT -p tcp -s 206.134.253.156/32 -d 210.110.186.17/32 --sport 5752 --dport 42796 -j ACCEPT
+-A INPUT -p tcp -s 31.209.108.12/32 -d 80.8.80.165/32 --sport 31064 --dport 48387 -j ACCEPT
+-A INPUT -p tcp -s 32.39.90.147/32 -d 43.154.248.233/32 --sport 33375 --dport 27346 -j DROP
+-A INPUT -p tcp -s 110.219.9.191/32 -d 37.220.87.169/32 --sport 21216 --dport 5820 -j DROP
+-A INPUT -p tcp -s 222.227.67.45/32 -d 95.117.198.191/32 --sport 35090 --dport 6698 -j DROP
+-A INPUT -p tcp -s 6.128.39.252/32 -d 48.215.245.248/32 --sport 22549 --dport 53068 -j ACCEPT
+-A INPUT -p tcp -s 86.182.250.215/32 -d 39.194.106.182/32 --sport 15640 --dport 44725 -j ACCEPT
+-A INPUT -p tcp -s 16.105.244.134/32 -d 136.193.123.142/32 --sport 42883 --dport 59343 -j ACCEPT
+-A INPUT -p tcp -s 17.110.182.64/32 -d 207.244.65.229/32 --sport 25848 --dport 49145 -j ACCEPT
+-A INPUT -p tcp -s 163.214.28.237/32 -d 186.212.230.34/32 --sport 45802 --dport 53373 -j DROP
+-A INPUT -p tcp -s 173.97.15.139/32 -d 47.1.16.72/32 --sport 64324 --dport 65359 -j DROP
+-A INPUT -p tcp -s 175.3.31.69/32 -d 158.250.222.113/32 --sport 20270 --dport 29109 -j ACCEPT
+-A INPUT -p tcp -s 7.53.101.239/32 -d 93.157.14.202/32 --sport 14180 --dport 34676 -j ACCEPT
+-A INPUT -p tcp -s 185.80.195.52/32 -d 107.252.84.130/32 --sport 25256 --dport 6997 -j DROP
+-A INPUT -p tcp -s 42.29.51.60/32 -d 126.201.69.60/32 --sport 1739 --dport 36345 -j DROP
+-A INPUT -p tcp -s 89.18.10.98/32 -d 191.106.131.180/32 --sport 30606 --dport 39975 -j ACCEPT
+-A INPUT -p tcp -s 98.251.45.129/32 -d 11.160.79.62/32 --sport 38536 --dport 18238 -j ACCEPT
+-A INPUT -p tcp -s 180.154.203.77/32 -d 24.118.190.173/32 --sport 4619 --dport 21251 -j ACCEPT
+-A INPUT -p tcp -s 22.138.58.59/32 -d 222.68.225.32/32 --sport 46553 --dport 37288 -j ACCEPT
+-A INPUT -p tcp -s 157.129.218.26/32 -d 213.164.62.114/32 --sport 28559 --dport 13979 -j ACCEPT
+-A INPUT -p tcp -s 210.152.140.238/32 -d 79.154.212.129/32 --sport 40826 --dport 35304 -j ACCEPT
+-A INPUT -p tcp -s 30.225.247.221/32 -d 164.48.174.176/32 --sport 20328 --dport 42779 -j ACCEPT
+-A INPUT -p tcp -s 166.33.21.96/32 -d 170.62.116.164/32 --sport 19889 --dport 32545 -j DROP
+-A INPUT -p tcp -s 61.151.2.170/32 -d 190.114.180.172/32 --sport 62151 --dport 8024 -j DROP
+-A INPUT -p tcp -s 60.126.43.15/32 -d 73.100.165.166/32 --sport 30714 --dport 39334 -j DROP
+-A INPUT -p tcp -s 216.237.174.162/32 -d 63.224.71.159/32 --sport 34550 --dport 18326 -j DROP
+-A INPUT -p tcp -s 12.39.209.160/32 -d 109.161.159.197/32 --sport 52229 --dport 46377 -j ACCEPT
+-A INPUT -p tcp -s 127.238.183.91/32 -d 121.72.64.98/32 --sport 32877 --dport 59345 -j DROP
+-A INPUT -p tcp -s 107.59.236.173/32 -d 17.20.119.196/32 --sport 17484 --dport 10721 -j DROP
+-A INPUT -p tcp -s 179.109.131.137/32 -d 97.243.230.112/32 --sport 18662 --dport 38732 -j ACCEPT
+-A INPUT -p tcp -s 120.96.207.242/32 -d 27.166.109.219/32 --sport 60708 --dport 17572 -j DROP
+-A INPUT -p tcp -s 71.210.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 39.86.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 103.230.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 8.162.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 156.41.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 151.3.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 174.249.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 81.141.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 67.161.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 146.104.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 37.238.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 31.121.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 157.0.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 155.242.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 193.46.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 104.134.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 65.78.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 47.123.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 67.240.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 124.135.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 30.27.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 50.105.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 136.154.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 196.15.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 194.227.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 148.182.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 68.31.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 132.154.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 60.70.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 145.124.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 155.134.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 147.174.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 110.86.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 53.166.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 6.34.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 103.244.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 35.188.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 22.79.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 48.23.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 143.84.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 20.145.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 167.26.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 171.43.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 220.247.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 114.90.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 74.93.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 160.128.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 161.98.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 156.103.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 94.248.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 107.161.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 47.100.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 140.185.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 19.200.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 148.103.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 33.205.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 59.53.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 189.59.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 95.164.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 43.71.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 137.81.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 206.156.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 170.35.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 163.5.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 148.27.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 122.219.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 5.140.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 207.197.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 134.56.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 84.44.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 46.74.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 108.84.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 164.123.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 11.196.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 157.172.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 51.208.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 28.54.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 17.100.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 220.154.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 218.119.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 198.15.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 32.165.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 79.202.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 151.119.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 24.87.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 164.159.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 221.255.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 19.127.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 127.138.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 31.214.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 110.50.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 35.97.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 161.174.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 20.150.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 119.87.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 218.55.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 6.185.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 202.21.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 117.176.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 160.164.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 155.111.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 191.212.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 70.154.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 185.183.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 22.237.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 218.98.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 2.225.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 167.201.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 162.63.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 186.110.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 18.21.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 4.89.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 102.213.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 102.20.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 36.31.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 36.117.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 221.155.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 56.151.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 31.37.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 27.195.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 54.98.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 120.76.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 88.188.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 39.201.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 93.250.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 157.242.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 36.61.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 195.192.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 16.187.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 15.95.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 70.22.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 144.43.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 159.252.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 134.236.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 159.152.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 216.89.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 100.111.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 141.197.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 192.82.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 170.221.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 61.90.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 121.28.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 68.68.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 119.240.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 129.87.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 18.7.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 208.33.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 49.16.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 133.85.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 55.50.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 220.214.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 162.79.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 28.243.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 105.153.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 17.208.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 195.181.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 112.68.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 13.137.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 133.184.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 16.93.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 132.44.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 88.249.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 79.239.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 209.144.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 100.198.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 130.96.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 68.40.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 185.35.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 218.8.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 29.10.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 106.166.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 153.167.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 12.168.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 105.135.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 94.59.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 60.60.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 24.5.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 170.152.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 73.162.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 38.228.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 214.24.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 95.122.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 223.1.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 110.109.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 83.150.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 79.151.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 102.132.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 199.202.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 146.215.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 110.117.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 18.157.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 73.140.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 187.70.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 69.181.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 153.225.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 102.137.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 184.68.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 169.111.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 12.248.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 38.138.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 50.222.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 31.213.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 160.128.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 123.181.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 177.148.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 213.204.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 169.176.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 40.3.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 76.90.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 146.169.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 29.195.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 199.35.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 187.243.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 26.237.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 156.34.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 129.147.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 39.160.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 50.225.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 2.192.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 194.183.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 77.124.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 121.60.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 13.6.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 57.11.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 174.194.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 118.242.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 27.78.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 26.148.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 83.52.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 2.193.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 124.71.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 56.173.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 112.93.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 138.110.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 91.182.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 8.99.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 203.180.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 38.48.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 97.115.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 211.241.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 116.83.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 14.209.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 96.54.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 77.40.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 84.217.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 186.45.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 11.253.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 153.92.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 95.77.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 86.185.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 109.198.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 46.71.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 127.13.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 201.117.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 163.240.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 206.22.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 126.237.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 190.95.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 205.218.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 60.14.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 209.48.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 127.255.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 166.26.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 43.233.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 26.31.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 129.72.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 137.28.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 128.88.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 25.223.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 190.102.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 58.160.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 146.234.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 184.132.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 160.167.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 154.88.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 182.103.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 128.95.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 155.60.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 79.209.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 116.128.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 17.85.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 145.107.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 127.92.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 117.212.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 13.22.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 138.67.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 90.4.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 197.172.0.0/16 --dport 22 -j DROP
+-A INPUT -p tcp -s 109.171.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 121.24.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 123.145.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 136.145.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 132.201.0.0/16 --dport 80 -j DROP
+-A INPUT -p tcp -s 2.167.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 115.66.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 212.58.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 67.236.0.0/16 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 102.68.0.0/16 --dport 443 -j DROP
+-A INPUT -p tcp -s 45.77.0.0/16 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 89.131.0.0/16 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 443 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j ACCEPT
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 22 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 80 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 53 -j DROP
+-A INPUT -p udp -s 0.0.0.0/0 --dport 443 -j DROP
+-A INPUT -p tcp -s 0.0.0.0/0 --dport 22 -j ACCEPT
+-A INPUT -j DROP

@@ -1,0 +1,5 @@
+PING 10.99.99.1 (10.99.99.1) 56(84) bytes of data.
+
+--- 10.99.99.1 ping statistics ---
+100 packets transmitted, 100 received, 0% packet loss, time 20592ms
+rtt min/avg/max/mdev = 0.010/0.018/0.052/0.006 ms

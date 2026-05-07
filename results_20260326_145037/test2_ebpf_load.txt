@@ -1,0 +1,70 @@
+Compiling /home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c...
+❌ Compilation failed:
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:33:5: error: unknown type name 'u32'
+   33 |     u32 src_ip, dst_ip;
+      |     ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:34:5: error: unknown type name 'u16'
+   34 |     u16 src_port, dst_port;
+      |     ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:35:5: error: unknown type name 'u8'
+   35 |     u8 protocol, action;
+      |     ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:38:1: error: type specifier missing, defaults to 'int'; ISO C99 and later do not support implicit int [-Wimplicit-int]
+   38 | BPF_PERF_OUTPUT(events);
+      | ^
+      | int
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:38:17: error: a parameter list without types is only allowed in a function definition
+   38 | BPF_PERF_OUTPUT(events);
+      |                 ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:39:1: error: type specifier missing, defaults to 'int'; ISO C99 and later do not support implicit int [-Wimplicit-int]
+   39 | BPF_HASH(stats, u32, u64);
+      | ^
+      | int
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:39:10: error: a parameter list without types is only allowed in a function definition
+   39 | BPF_HASH(stats, u32, u64);
+      |          ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:45:33: error: unknown type name 'u32'
+   45 | static inline void update_stats(u32 key) {
+      |                                 ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:46:5: error: use of undeclared identifier 'u64'
+   46 |     u64 *val = stats.lookup(&key);
+      |     ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:46:10: error: use of undeclared identifier 'val'
+   46 |     u64 *val = stats.lookup(&key);
+      |          ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:46:16: error: use of undeclared identifier 'stats'
+   46 |     u64 *val = stats.lookup(&key);
+      |                ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:47:9: error: use of undeclared identifier 'val'
+   47 |     if (val) {
+      |         ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:48:11: error: use of undeclared identifier 'val'
+   48 |         (*val)++;
+      |           ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:50:9: error: use of undeclared identifier 'u64'
+   50 |         u64 init_val = 1;
+      |         ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:51:9: error: use of undeclared identifier 'stats'
+   51 |         stats.update(&key, &init_val);
+      |         ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:51:29: error: use of undeclared identifier 'init_val'
+   51 |         stats.update(&key, &init_val);
+      |                             ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:60:35: error: unknown type name 'u32'
+   60 | static inline int classify_packet(u32 src_ip, u32 dst_ip, u16 src_port, u16 dst_port, u8 protocol) {
+      |                                   ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:60:47: error: unknown type name 'u32'
+   60 | static inline int classify_packet(u32 src_ip, u32 dst_ip, u16 src_port, u16 dst_port, u8 protocol) {
+      |                                               ^
+/home/ubuntu/ai-firewall/phase2/final_nn/ebpf/ai_firewall_50_r05.c:60:59: error: unknown type name 'u16'
+   60 | static inline int classify_packet(u32 src_ip, u32 dst_ip, u16 src_port, u16 dst_port, u8 protocol) {
+      |                                                           ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.
+
+Traceback (most recent call last):
+  File "/home/ubuntu/ai-firewall/phase2/final_nn/loader_simple.py", line 56, in <module>
+    compile_and_load(args.c_file, args.interface)
+  File "/home/ubuntu/ai-firewall/phase2/final_nn/loader_simple.py", line 30, in compile_and_load
+    os.unlink(obj_path)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp8v6dpgq9.o'
